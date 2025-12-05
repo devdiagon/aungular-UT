@@ -1,0 +1,29 @@
+<h1 class="title">{{ title }}</h1>
+
+@if (isLoggedIn) {
+  <p id="message">
+    Bienvenido, {{ username }}
+  </p>
+}
+
+<button id="loginBtn" (click)="login()">
+  Iniciar sesión
+</button>
+
+<input
+  type="text"
+  id="nameInput"
+  [value]="username"
+  (input)="onNameChange($event)"
+  placeholder="Ingrese su nombre"
+/>
+
+<ul>
+  @for (role of roles; track $index) {
+    <li class="item">
+      {{ role }}
+    </li>
+  }
+</ul>
+
+

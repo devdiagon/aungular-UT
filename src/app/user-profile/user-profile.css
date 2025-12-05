@@ -1,0 +1,42 @@
+.title {
+  color: #1f2937;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#message {
+  color: green;
+  padding: 6px;
+  border: 1px solid green;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+input {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #9ca3af;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.item {
+  background-color: #f3f4f6;
+  padding: 4px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+}
